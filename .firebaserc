@@ -1,6 +1,7 @@
 {
   "projects": {
-    "default": "satupaket-a7b4c"
+    "default": "satupaket-a7b4c",
+    "y": "test-9a96a"
   },
   "targets": {
     "satupaket-a7b4c": {
@@ -14,6 +15,13 @@
       "hosting": {
         "main": [
           "mending-gabung"
+        ]
+      }
+    },
+    "test-9a96a": {
+      "hosting": {
+        "main": [
+          "test-9a96a"
         ]
       }
     }

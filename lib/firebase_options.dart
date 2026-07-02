@@ -53,9 +53,9 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyDeK6jIdpkEaE5Etq5zMKZ2lIsiTTw1-PM',
     appId: '1:441230573231:web:a91dc5c5cc91f6aefe1e5a',
     messagingSenderId: '441230573231',
-    projectId: 'mending-gabung',
-    authDomain: 'mending-gabung.firebaseapp.com',
-    storageBucket: 'mending-gabung.firebasestorage.app',
+    projectId: 'test-9a96a',
+    authDomain: 'test-9a96a.firebaseapp.com',
+    storageBucket: 'test-9a96a.firebasestorage.app',
     measurementId: 'G-KC6GB1KJ98',
   );
 
@@ -63,7 +63,7 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyBtSi2CuJa07GlkujzdPq8B1cxFIKW8_uA',
     appId: '1:441230573231:android:d995563921557be8fe1e5a',
     messagingSenderId: '441230573231',
-    projectId: 'mending-gabung',
-    storageBucket: 'mending-gabung.firebasestorage.app',
+    projectId: 'test-9a96a',
+    storageBucket: 'test-9a96a.firebasestorage.app',
   );
 }
