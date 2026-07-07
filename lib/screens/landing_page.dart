@@ -293,7 +293,7 @@ class _LandingPageState extends State<LandingPage> {
                       ),
                       const SizedBox(height: 25),
                       Text(
-                        "Layanan konsolidasi paket lokal pertama di Lampung. Belanja dari mana saja, kumpulkan di gudang Bandar Lampung, dan kirim sekaligus ke kabupaten Anda.",
+                        "Layanan konsolidasi paket lokal pertama di Lampung. Belanja dari mana saja, kumpulkan di gudang Bandar Lampung, dan kirim sekaligus ke kabupaten Anda untuk efisiensi ongkos kirim.",
                         style: TextStyle(
                           color: Colors.black.withOpacity(0.6),
                           fontSize: isDesktop ? 18 : 16,
