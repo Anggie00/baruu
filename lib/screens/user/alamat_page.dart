@@ -199,7 +199,7 @@ class _AlamatPageState extends State<AlamatPage> {
         _resetForm();
       });
       if (mounted) {
-        CustomNotification.showSuccess(context, editingId != null ? "Alamat diperbarui!" : "Alamat disimpan!");
+        CustomNotification.showSuccess(context, editingId != null ? "Alamat diperbarui!" : "Alamat Tersimpan!");
       }
     } catch (e) {
       if (mounted) CustomNotification.showError(context, "Gagal: $e");
